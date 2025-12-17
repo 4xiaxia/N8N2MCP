@@ -337,7 +337,7 @@ zope-interface==7.2
 zstandard==0.23.0
 
 # Legacy packages from agent_marketplace (smaller footprint)
-Brotli==1.1.0
+Brotli==1.2.0
 brotlicffi==1.1.0.0
 curio==1.6
 cython==3.1.2
