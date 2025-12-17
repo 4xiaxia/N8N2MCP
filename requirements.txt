@@ -148,7 +148,7 @@ marshmallow==3.26.1
 matplotlib-inline==0.1.7
 
 # MCP (Model Context Protocol)
-mcp==1.9.4
+mcp==1.23.0
 mcpadapt==0.1.10
 mdurl==0.1.2
 mistune==3.1.3
