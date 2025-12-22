@@ -144,7 +144,7 @@ litellm==1.72.6
 lxml==4.9.4
 markdown-it-py==3.0.0
 markupsafe==3.0.2
-marshmallow==3.26.1
+marshmallow==3.26.2
 matplotlib-inline==0.1.7
 
 # MCP (Model Context Protocol)
