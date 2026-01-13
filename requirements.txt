@@ -61,7 +61,7 @@ et-xmlfile==2.0.0
 executing==2.2.0
 faiss-cpu==1.11.0
 fastjsonschema==2.21.1
-filelock==3.18.0
+filelock==3.20.3
 
 # Flask extensions
 # Removed duplicate flask entries - using Flask==3.0.0 and Flask-CORS==4.0.0 from above
