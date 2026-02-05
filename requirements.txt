@@ -222,7 +222,7 @@ postgrest==1.1.1
 posthog==4.10.0
 prompt-toolkit==3.0.51
 propcache==0.3.2
-protobuf==5.29.5
+protobuf==5.29.6
 ptyprocess==0.7.0
 pure-eval==0.2.3
 
