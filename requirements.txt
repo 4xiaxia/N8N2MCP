@@ -159,7 +159,7 @@ mypy-extensions==1.1.0
 
 # Jupyter notebook handling
 nbclient==0.10.2
-nbconvert==7.16.6
+nbconvert==7.17.0
 nbformat==5.10.4
 networkx==3.5
 nltk==3.9.1
