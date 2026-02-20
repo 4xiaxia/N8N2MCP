@@ -19,7 +19,7 @@ blinker==1.7.0
 build==1.2.2.post1
 
 # Web Framework packages
-Flask==3.0.0
+Flask==3.1.3
 Flask-CORS==4.0.0
 fastapi==0.115.12
 fastmcp
@@ -64,7 +64,7 @@ fastjsonschema==2.21.1
 filelock==3.18.0
 
 # Flask extensions
-# Removed duplicate flask entries - using Flask==3.0.0 and Flask-CORS==4.0.0 from above
+# Removed duplicate flask entries - using Flask==3.1.3 and Flask-CORS==4.0.0 from above
 flask-restx==1.3.0
 flask-sqlalchemy==3.1.1
 flatbuffers==25.2.10
