@@ -42,7 +42,7 @@ coloredlogs==15.0.1
 cryptography==45.0.4
 PyJWT==2.10.1
 python_bcrypt==0.3.2
-pyOpenSSL==25.1.0
+pyOpenSSL==26.0.0
 
 # Data and JSON handling
 dataclasses-json==0.6.7
